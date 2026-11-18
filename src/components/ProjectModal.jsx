@@ -21,6 +21,7 @@ export default function ProjectModal({ project, onClose }) {
       <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 space-y-6 relative shadow-2xl">
         <button
           onClick={onClose}
+          aria-label="Close project modal"
           className="absolute top-5 right-5 text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 font-mono text-sm cursor-pointer"
         >
           <i className="fa-solid fa-xmark text-lg"></i>

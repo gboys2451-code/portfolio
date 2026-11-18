@@ -56,6 +56,7 @@ export default function Navbar({ isDark, onToggleTheme, onOpenAiDrawer, onOpenSe
           {/* AI Settings Modal Toggle */}
           <button
             onClick={onOpenSettings}
+            aria-label="Open AI Assistant Settings"
             className="p-2 rounded-md border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition cursor-pointer"
             title="AI Settings & API Key"
           >

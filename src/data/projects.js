@@ -6,7 +6,7 @@ export const projectsData = [
     category: "web",
     categoryLabel: "Luxury E-Commerce",
     subheading: "React / Tailwind",
-    image: "/assets/img/projek1.png",
+    image: "/assets/img/projek0.png",
     description: "High-end fashion e-commerce platform delivering an elevated shopping experience with real-time catalog filtering, interactive cart state, and streamlined checkout UI.",
     tech: ["React.js", "Tailwind CSS", "JavaScript (ES6+)", "HTML5"],
     overview: "Maison Velouré is a modern e-commerce fashion boutique platform engineered to deliver an elevated shopping experience. Engineered with mobile-first responsiveness, it features instant dynamic catalog filtering, reactive shopping cart persistence via localStorage, and a frictionless multi-step checkout workflow.",
@@ -16,8 +16,8 @@ export const projectsData = [
       "Integrated persistent local state management for shopping cart sessions.",
       "Optimized images and CSS layout to ensure minimal Cumulative Layout Shift (CLS)."
     ],
-    demoUrl: "https://ulzzang23.github.io/maisonveloure/",
-    githubUrl: "https://github.com/ulzzang23/maisonveloure"
+    demoUrl: "https://maisonveloure-rahr-1mbkh8ucn-ulzzang23s-projects.vercel.app/",
+    githubUrl: "https://github.com/kaiiooo23/maisonveloure"
   },
   {
     id: "techcare",

@@ -30,6 +30,7 @@ export default function SettingsModal({ isOpen, onClose, onShowToast }) {
           <h3 className="text-zinc-900 dark:text-zinc-100 font-bold">AI Assistant Configuration</h3>
           <button
             onClick={onClose}
+            aria-label="Close configuration modal"
             className="text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 cursor-pointer"
           >
             <i className="fa-solid fa-xmark"></i>

@@ -24,6 +24,12 @@ export default function Contact({ onShowToast }) {
       return;
     }
 
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(senderEmail.trim())) {
+      onShowToast("Please enter a valid email address.", false);
+      return;
+    }
+
     setIsSubmitting(true);
 
     try {
@@ -42,7 +48,7 @@ export default function Contact({ onShowToast }) {
       });
 
       if (response.ok) {
-        onShowToast("Message sent successfully! Arief will reply soon.", true);
+        onShowToast("Message sent successfully! Akbar will reply soon.", true);
         setFormData({ senderName: '', senderEmail: '', senderMessage: '' });
       } else {
         throw new Error("Network response was not ok");

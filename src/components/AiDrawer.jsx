@@ -99,6 +99,7 @@ export default function AiDrawer({ isOpen, onClose, onOpenSettings }) {
           </div>
           <button
             onClick={onClose}
+            aria-label="Close AI Assistant Drawer"
             className="text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-100 p-1 cursor-pointer"
           >
             <i className="fa-solid fa-xmark text-sm"></i>
@@ -163,6 +164,7 @@ export default function AiDrawer({ isOpen, onClose, onOpenSettings }) {
             <input
               ref={inputRef}
               type="text"
+              aria-label="Ask AI Assistant a question"
               value={inputVal}
               onChange={(e) => setInputVal(e.target.value)}
               placeholder="Ask about skills, experience, or projects..."
